@@ -1,0 +1,11 @@
+name: sqlite-litestream
+website_url: https://github.com/fabiocicerchia/sqlite-litestream
+description: Runs SQLite and Litestream side-by-side, replicating the database to S3-compatible storage in real time.
+licenses:
+  - Apache-2.0
+platforms:
+  - Docker
+  - Go
+tags:
+  - Database Management
+source_code_url: https://github.com/fabiocicerchia/sqlite-litestream
