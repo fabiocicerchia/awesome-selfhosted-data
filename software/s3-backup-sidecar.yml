@@ -1,0 +1,11 @@
+name: s3-backup-sidecar
+website_url: https://github.com/fabiocicerchia/s3-backup-sidecar
+description: Backup sidecar based on restic with built-in cron scheduling, configured entirely through environment variables, targeting S3-compatible storage.
+licenses:
+  - Apache-2.0
+platforms:
+  - Docker
+  - Shell
+tags:
+  - Backup
+source_code_url: https://github.com/fabiocicerchia/s3-backup-sidecar
